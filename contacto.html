@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pagina web sobre el EMSaD 34 de San Cristobal Chayuco">
+    <meta name="author" content="Heidi Yamit Abrego Nicolas & Emir Garcia Gutierrez">
+    <meta name="robots" content="index, follow">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <title>EMSaD No.34 "San Cristobal Chayuco"</title>
+
+    <link rel="icon" href="Imagenes/Icono emsad.png">
+    <link rel="stylesheet" href="CSS/Estilos.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="div-logotipos">
+        <a href="https://www.gob.mx/sep"><img src="Imagenes/SEP_Logo_(2024).png" alt="SEP" class="logotipos"></a> |
+        <a href="https://www.cecyteo.edu.mx/"><img src="Imagenes/cecyteo - copia.png" alt="CECyTEO" class="logotipos2"></a> |
+        <a href="https://www.oaxaca.gob.mx/ieepo/"><img src="Imagenes/logo_oaxaca.png" alt="Oaxaca" class="logotipos2"></a>
+    </div>
+
+    <div class="header-logotext">
+        <div>
+            <img src="Imagenes/san cristobal.png" alt="Logotipo EMSaD 34" class="logotipo">
+        </div>
+
+        <div class="header-texto">
+            <h1 class="header-h1">EMSaD 34 "San Cristóbal Chayuco"</h1>
+            <h3 class="header-slogan">Dirección de educación a distancia</h3>
+        </div>
+    </div>
+</header>
+
+
+    <nav class="nav">
+
+        <ul class="nav-menu">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="historia.html">Historia</a></li>
+            <li><a href="misionyvision.html">Misión y Visión</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="oferta.html">Oferta</a></li>
+            <li><a href="eventos.html">Eventos deportivos</a></li>
+            <li><a href="actividades.html">Académicas</a></li>
+            <li><a href="docentes.html">Docentes</a></li>
+            <li><a href="galería.html">Galería</a></li>
+            <li><a href="mascota.html">Mascota</a></li>
+
+        </ul>
+
+    </nav>
+
+
+<main class="main">
+    <section id="mascota" class="contacto">
+    <h2 class="titulo-contacto">:::::::::::::::::::::::Formulario de Contacto::::::::::::::::::::::</h2>
+
+    <div class="contenedor-contacto">
+        <form action="procesar.php" method="post" id="FYamit">
+            <label for="nombre">Nombre: </label><br>
+            <input type="text" name="nombre" id="nombre" required><br><br>
+
+            <label for="apellido">Apellido: </label><br>
+            <input type="text" name="apellido" id="apellido" required><br><br>
+
+            <label for="correo">Correo Electronico: </label><br>
+            <input type="email" name="correo" id="correo" required><br><br>
+
+            <label for="asunto">Asunto: </label><br>
+            <input type="text" name="asunto" id="asunto" required><br><br>
+
+            <label for="mensaje">Mensaje: </label><br>
+            <textarea name="mensaje" id="mensaje" rows="5" cols="40" required></textarea><br><br>
+            
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+</section>
+</main>
+
+<footer class="pie">
+
+        <div class="contenedor-pie">
+
+            <div class="columna">
+                <h3>DIRECCIÓN</h3>
+                <p><i class="fa-solid fa-location-dot"></i> Av. Juarez No.30, San Cristobal Chayuco</p>
+                <p><i class="fa-solid fa-phone"></i> Tel: 954 164 1366</p>
+            </div>
+
+            <div class="columna">
+                <h3>CONTACTO</h3>
+                <p><i class="fa-solid fa-envelope"></i> contacto.emsad@cecyte.edu.mx</p>
+            </div>
+
+            <div class="columna">
+                <h3>SÍGUENOS</h3>
+                <p><i class="fa-brands fa-facebook"></i> Emsad 34 San Cristóbal Chayuco</p>
+            </div>
+
+        </div>
+
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
